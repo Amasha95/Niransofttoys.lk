@@ -2,20 +2,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ff6b35"/>
-      <stop offset="100%" stop-color="#ffb703"/>
+      <stop offset="0%" stop-color="#ff9eb5"/>
+      <stop offset="100%" stop-color="#ffcf99"/>
     </linearGradient>
   </defs>
 
   <rect width="64" height="64" rx="16" fill="url(#bg)"/>
 
-  <!-- Toy-inspired decoration -->
-  <circle cx="49" cy="15" r="6" fill="#ffffff"/>
-  <circle cx="49" cy="15" r="3" fill="#3a86ff"/>
+  <!-- Teddy bear ears -->
+  <circle cx="19" cy="17" r="9" fill="#9b5e43"/>
+  <circle cx="45" cy="17" r="9" fill="#9b5e43"/>
+  <circle cx="19" cy="17" r="5" fill="#f5c6a5"/>
+  <circle cx="45" cy="17" r="5" fill="#f5c6a5"/>
 
-  <path d="M15 49 L15 15 L23 15 L41 39 L41 15 L49 15 L49 49 L41 49 L23 25 L23 49 Z"
-        fill="#ffffff" stroke="#ffffff"
-        stroke-linejoin="round"/>
+  <!-- Teddy bear face -->
+  <circle cx="32" cy="32" r="23" fill="#b87950"/>
 
-  <circle cx="12" cy="53" r="3" fill="#3a86ff"/>
+  <!-- Eyes -->
+  <circle cx="24" cy="29" r="2.5" fill="#30221c"/>
+  <circle cx="40" cy="29" r="2.5" fill="#30221c"/>
+
+  <!-- Muzzle -->
+  <ellipse cx="32" cy="39" rx="10" ry="7" fill="#f5d3b5"/>
+  <ellipse cx="32" cy="36" rx="3" ry="2.5" fill="#30221c"/>
+  <path d="M32 38v3m0 0q-4 4-7 0m7 0q4 4 7 0"
+        fill="none" stroke="#30221c"
+        stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Cute cheeks -->
+  <circle cx="18" cy="38" r="3" fill="#f49aa9" opacity=".8"/>
+  <circle cx="46" cy="38" r="3" fill="#f49aa9" opacity=".8"/>
 </svg>
