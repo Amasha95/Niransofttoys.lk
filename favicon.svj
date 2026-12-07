@@ -1,0 +1,21 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6b35"/>
+      <stop offset="100%" stop-color="#ffb703"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+
+  <!-- Toy-inspired decoration -->
+  <circle cx="49" cy="15" r="6" fill="#ffffff"/>
+  <circle cx="49" cy="15" r="3" fill="#3a86ff"/>
+
+  <path d="M15 49 L15 15 L23 15 L41 39 L41 15 L49 15 L49 49 L41 49 L23 25 L23 49 Z"
+        fill="#ffffff" stroke="#ffffff"
+        stroke-linejoin="round"/>
+
+  <circle cx="12" cy="53" r="3" fill="#3a86ff"/>
+</svg>
